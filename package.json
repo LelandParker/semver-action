@@ -20,7 +20,7 @@
     "@actions/core": "1.10.1",
     "@actions/github": "6.0.0",
     "@conventional-commits/parser": "0.4.1",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "semver": "7.5.4"
   },
   "devDependencies": {
